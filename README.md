@@ -31,11 +31,9 @@
 
 ## 🏆 LeetCode Statistics
 
-## 🏆 LeetCode Statistics
-
 <div align="center">
 
-[![LeetCode Stats](https://leetcard.jacoblin.cool/UTESnake?theme=dark&font=JetBrains%20Mono&ext=heatmap&cache=0)](https://leetcode.com/u/UTESnake/)
+[![LeetCode Stats](https://leetcard.jacoblin.cool/UTESnake?theme=dark&font=JetBrains%20Mono&ext=heatmap&cache=0)](https://leetcode.com/u/HongThuySnake/)
 
 </div>
 
