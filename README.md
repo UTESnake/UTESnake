@@ -41,7 +41,7 @@
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-LeetCode_Solutions-181717?style=for-the-badge&logo=github)](https://leetcode.com/u/HongThuySnake/)
+[![GitHub](https://img.shields.io/badge/GitHub-LeetCode_Solutions-181717?style=for-the-badge&logo=github)](https://leetcode.com/u/UTESnake/)
 
 [![LeetCode](https://img.shields.io/badge/LeetCode-HongThuySnake-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/HongThuySnake/)
 
