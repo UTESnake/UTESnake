@@ -28,7 +28,7 @@
 
 ## 🏆 LeetCode Statistics
 
-[![LeetCode Stats](https://leetcard.jacoblin.cool/LEETCODE_USERNAME?theme=dark)](https://leetcode.com/u/LEETCODE_USERNAME/)
+[![LeetCode Stats](https://leetcard.jacoblin.cool/LEETCODE_USERNAME?theme=dark)]([https://leetcode.com/u/LEETCODE_USERNAME/](https://leetcode.com/u/UTESnake/))
 
 ### 📚 My LeetCode Solutions
 
