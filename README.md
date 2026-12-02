@@ -26,11 +26,14 @@
 
 ---
 
+
+---
+
 ## 🏆 LeetCode Statistics
 
-[![LeetCode Stats](https://leetcard.jacoblin.cool/TEN_LEETCODE_CUA_BAN?theme=dark)](https://leetcode.com/u/UTESnake/)
+[![LeetCode Stats](https://leetcard.jacoblin.cool/UTESnake?theme=dark&font=Roboto&ext=heatmap)](https://leetcode.com/u/UTESnake/)
 
 ### 📚 My LeetCode Solutions
 
-[View My Solutions](https://github.com/UTESnake/LeetCode)
+[![GitHub](https://img.shields.io/badge/GitHub-LeetCode_Solutions-181717?style=for-the-badge&logo=github)](https://github.com/UTESnake/LeetCode)
 
