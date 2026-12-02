@@ -31,7 +31,14 @@
 
 ## 🏆 LeetCode Statistics
 
-[![LeetCode Stats](https://leetcard.jacoblin.cool/UTESnake?theme=dark&font=Roboto&ext=heatmap)](https://leetcode.com/u/UTESnake/)
+## 🏆 LeetCode Statistics
+
+<div align="center">
+
+[![LeetCode Stats](https://leetcard.jacoblin.cool/UTESnake?theme=dark&font=JetBrains%20Mono&ext=heatmap&cache=0)](https://leetcode.com/u/UTESnake/)
+
+</div>
+
 
 ### 📚 My LeetCode Solutions
 
